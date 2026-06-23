@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Star background accent shadows -->
+    <path
+        android:fillColor="#111A24"
+        android:pathData="M54,20 Q54,54 20,54 Q54,18 54,20 Z" />
+    <!-- Outer accent star spark -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M54,14 L59,38 L84,54 L59,70 L54,94 L49,70 L24,54 L49,38 Z" />
+    <!-- Inner glowing node star spark (Material You style) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,26 L57,43 L74,54 L57,65 L54,82 L51,65 L34,54 L51,43 Z" />
+    <!-- Centered spark nucleus -->
+    <path
+        android:fillColor="#FDBA74"
+        android:pathData="M54,44 L55,49 L60,54 L55,59 L54,64 L53,59 L48,54 L53,49 Z" />
+</vector>

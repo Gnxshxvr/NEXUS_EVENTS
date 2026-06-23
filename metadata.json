@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Events",
+  "description": "Nexus Events AI - Next-generation Enterprise Event Intelligence Platform for smart scheduling, matching, and assistant support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
